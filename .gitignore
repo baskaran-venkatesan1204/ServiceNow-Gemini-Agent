@@ -1,0 +1,5 @@
+# Virtual Environments
+.venv/
+
+# Secrets and environment variables
+.env
